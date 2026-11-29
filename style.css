@@ -67,6 +67,7 @@ h1.Invol{
     padding: 20px 50px;
     font-size: 24px;
     background-color:#E8D7A8;
+    border-radius: 10px;
 }
 
 #P1{
@@ -99,9 +100,45 @@ h1.Invol{
 .History {
     background-color:#E8D7A8 ;
     max-width: 600px;
-    margin: 40px auto;
+    margin: 0px;
     padding: 60px;
     box-sizing: border-box;
+    
+}
+
+.container1{
+    display: flex;
+    align-items: stretch;
+    padding: 40px;
+    gap: 30px;
+    
+}
+.pic11{
+    
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.pic11 img{
+    width: 100%;
+    flex: 1;
+    
+    object-fit: cover;
+
+    border:15px solid white;
+    box-sizing: border-box;
+    box-shadow: 1px 1px gray;
+
+}
+
+.History h2, h3 {
+    font-size: 24px;
+    text-transform: uppercase;
+}
+.History p {
+    font-size: 18px;
+
 }
 
 
