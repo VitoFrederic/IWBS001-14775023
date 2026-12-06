@@ -16,13 +16,11 @@
     flex-direction: column;
 }
 .Member1{
-    grid-template-columns: 1fr;
+    flex-direction: column;
 }
 .photo{
     flex-direction: column;
 }
-
-
 }
 
 body{
